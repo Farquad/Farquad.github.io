@@ -1329,6 +1329,49 @@ const musicHistoryEvents = [
 
 timelineData.push(...musicHistoryEvents);
 
+const musicalInstrumentsEvents = [
+    // Antichità e Medioevo
+    { year: -3000, title: "Prime arpe raffigurate in Mesopotamia (circa 3000 a.C.); in Egitto compaiono verso il 2500 a.C.", category: "cultura", importance: 4 },
+    { year: -2600, title: "Le lire delle tombe reali di Ur, in Sumeria, tra i più antichi strumenti a corde conservati (circa 2600-2500 a.C.)", category: "cultura", importance: 3.5 },
+    { year: -433, title: "Sepoltura del marchese Yi di Zeng con un set di 65 campane di bronzo, capolavoro dell'antica musica cinese", category: "cultura", importance: 4 },
+    { year: -270, title: "Ctesibio di Alessandria inventa l'hydraulis, l'organo idraulico (circa 270 a.C.)", category: "tecnologia", importance: 3.5 },
+    { year: 757, title: "L'imperatore bizantino Costantino V dona un organo a Pipino il Breve: lo strumento entra nell'Europa occidentale", category: "cultura", importance: 4 },
+    { year: 822, title: "Il musicista Ziryab arriva a Cordova: prime testimonianze dell'oud arabo in Europa, da cui deriverà il liuto (circa 822)", category: "cultura", importance: 4.5 },
+
+    // Età moderna
+    { year: 1564, title: "Andrea Amati a Cremona costruisce il violino 'Carlo IX', il più antico violino datato sopravvissuto, per la corte francese", category: "cultura", importance: 3.5 },
+    { year: 1700, title: "Johann Christoph Denner a Norimberga inventa il clarinetto (circa 1700)", category: "tecnologia", importance: 4 },
+    { year: toNumber("18/12/1737"), title: "Morte a Cremona di Antonio Stradivari, il liutaio più celebre della storia", category: "cultura", importance: 4 },
+
+    // Ottocento
+    { year: 1810, title: "Sébastien Érard brevetta l'arpa a doppio movimento, la base dell'arpa da concerto moderna", category: "tecnologia", importance: 4.5 },
+    { year: 1818, title: "Heinrich Stölzel e Friedrich Blühmel brevettano le valvole per gli ottoni, che rendono cromatici tromba e corno", category: "tecnologia", importance: 4 },
+    { year: 1821, title: "Friedrich Buschmann a Berlino costruisce l'armonica a bocca (data tradizionale, priva di conferme contemporanee)", category: "tecnologia", importance: 4.5 },
+    { year: toNumber("23/05/1829"), title: "Cyrill Demian ottiene a Vienna il brevetto della fisarmonica, depositato il 6 maggio", category: "tecnologia", importance: 4 },
+    { year: toNumber("22/06/1846"), title: "Adolphe Sax ottiene il brevetto del sassofono", category: "tecnologia", importance: 3 },
+    { year: 1847, title: "Theobald Böhm presenta il flauto traverso moderno, con il sistema di chiavi che porta il suo nome", category: "tecnologia", importance: 4 },
+    { year: toNumber("05/03/1853"), title: "Fondazione a New York della Steinway & Sons, destinata a dominare la costruzione dei pianoforti da concerto", category: "cultura", importance: 4.5 },
+    { year: 1856, title: "Antonio de Torres a Siviglia costruisce 'La Leona', modello della chitarra classica moderna", category: "cultura", importance: 4 },
+
+    // Novecento: strumenti elettrici ed elettronici
+    { year: 1909, title: "William F. Ludwig brevetta il pedale della grancassa: nasce la batteria moderna", category: "tecnologia", importance: 4.5 },
+    { year: 1920, title: "Lev Termen inventa il theremin, il primo strumento elettronico suonato senza toccarlo", category: "tecnologia", importance: 3.5 },
+    { year: toNumber("20/04/1928"), title: "Debutto pubblico delle Ondes Martenot all'Opéra di Parigi", category: "tecnologia", importance: 4 },
+    { year: 1932, title: "La Rickenbacker avvia la produzione della 'Frying Pan', la prima chitarra elettrica prodotta in serie (prototipo del 1931)", category: "tecnologia", importance: 3.5 },
+    { year: 1935, title: "Laurens Hammond lancia l'organo Hammond, che produce il suono con ruote foniche elettromagnetiche", category: "tecnologia", importance: 4 },
+    { year: 1950, title: "Leo Fender lancia la Broadcaster, poi Telecaster: la prima chitarra elettrica solid body prodotta in serie", category: "tecnologia", importance: 3.5 },
+    { year: 1954, title: "La Fender presenta la Stratocaster, la chitarra elettrica più imitata della storia", category: "tecnologia", importance: 3.5 },
+    { year: 1962, title: "Jim Marshall presenta a Londra l'amplificatore JTM45, origine del suono rock britannico", category: "tecnologia", importance: 4.5 },
+    { year: 1970, title: "La Moog lancia il Minimoog Model D, il primo sintetizzatore portatile di larga diffusione", category: "tecnologia", importance: 3.5 },
+    { year: 1979, title: "Il Fairlight CMI diventa il primo campionatore digitale commerciale", category: "tecnologia", importance: 4 },
+    { year: 1980, title: "La Roland lancia la drum machine TR-808, alla base di hip hop e musica elettronica", category: "tecnologia", importance: 4 },
+    { year: 1983, title: "Presentazione dello standard MIDI, che permette a strumenti elettronici di marche diverse di comunicare", category: "tecnologia", importance: 3 },
+    { year: 1983, title: "La Yamaha lancia il sintetizzatore digitale DX7, tra i più venduti e usati degli anni Ottanta", category: "tecnologia", importance: 3.5 },
+    { year: 1997, title: "La Antares lancia Auto-Tune, software di correzione dell'intonazione che cambierà il canto pop", category: "tecnologia", importance: 4.5 }
+];
+
+timelineData.push(...musicalInstrumentsEvents);
+
 const aiHistoryEvents = [
     // Storia dell'Intelligenza Artificiale
     { year: toNumber("01/10/1950"), title: "Alan Turing propone il Test di Turing ('Computing Machinery and Intelligence')", category: "scienza", importance: 2.5 },
